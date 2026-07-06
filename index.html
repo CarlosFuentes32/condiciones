@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desafío Condiciones</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="encabezado">
+    <p class="etiqueta">Desafío Latam</p>
+    <h1>Desafío: Condiciones</h1>
+    <p>Tres ejercicios de JavaScript y manipulación del DOM.</p>
+  </header>
+
+  <main>
+    <section class="ejercicio">
+      <h2>Ejercicio 1: Borde interactivo</h2>
+      <p>Haz clic en la imagen para agregar o quitar el borde rojo.</p>
+      <img id="imagen-borde" class="imagen-principal" src="assets/img/paisaje.svg" alt="Paisaje ilustrado con montañas y sol">
+    </section>
+
+    <section class="ejercicio">
+      <h2>Ejercicio 2: Elige tus stickers</h2>
+      <p>Puedes llevar un máximo de 10 stickers en total.</p>
+
+      <div class="stickers">
+        <article class="sticker">
+          <img src="assets/img/sticker-html.svg" alt="Sticker de HTML">
+          <label for="cantidad-html">HTML</label>
+          <input id="cantidad-html" class="cantidad-sticker" type="number" min="0" placeholder="0">
+        </article>
+
+        <article class="sticker">
+          <img src="assets/img/sticker-css.svg" alt="Sticker de CSS">
+          <label for="cantidad-css">CSS</label>
+          <input id="cantidad-css" class="cantidad-sticker" type="number" min="0" placeholder="0">
+        </article>
+
+        <article class="sticker">
+          <img src="assets/img/sticker-js.svg" alt="Sticker de JavaScript">
+          <label for="cantidad-js">JavaScript</label>
+          <input id="cantidad-js" class="cantidad-sticker" type="number" min="0" placeholder="0">
+        </article>
+      </div>
+
+      <button id="verificar-stickers" type="button">Verificar</button>
+      <p id="resultado-stickers" class="resultado" aria-live="polite"></p>
+    </section>
+
+    <section class="ejercicio">
+      <h2>Ejercicio 3: Verifica el password</h2>
+      <p>Selecciona los tres dígitos de la clave.</p>
+
+      <div class="selectores" aria-label="Dígitos del password">
+        <select id="digito-1" aria-label="Primer dígito"></select>
+        <select id="digito-2" aria-label="Segundo dígito"></select>
+        <select id="digito-3" aria-label="Tercer dígito"></select>
+      </div>
+
+      <button id="ingresar-password" type="button">Ingresar</button>
+      <p id="resultado-password" class="resultado" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

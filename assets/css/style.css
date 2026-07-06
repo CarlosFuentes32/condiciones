@@ -1,0 +1,128 @@
+:root {
+  --fondo: #f4f6fb;
+  --tarjeta: #ffffff;
+  --texto: #273043;
+  --secundario: #667085;
+  --acento: #5b5bd6;
+  --borde: #dfe3ec;
+  --rojo: #e11d48;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+.encabezado {
+  padding: 48px 20px 30px;
+  text-align: center;
+}
+
+.encabezado h1 { margin: 4px 0; }
+.encabezado p { margin: 0; color: var(--secundario); }
+
+.etiqueta {
+  color: var(--acento) !important;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+main {
+  width: min(920px, calc(100% - 32px));
+  margin: 0 auto 60px;
+}
+
+.ejercicio {
+  margin-bottom: 24px;
+  padding: 30px;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  background: var(--tarjeta);
+  box-shadow: 0 8px 24px rgba(39, 48, 67, 0.06);
+  text-align: center;
+}
+
+.ejercicio h2 { margin-top: 0; }
+.ejercicio > p { color: var(--secundario); }
+
+.imagen-principal {
+  display: block;
+  width: min(460px, 100%);
+  margin: 24px auto 0;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.imagen-principal.con-borde { border-color: red; }
+
+.stickers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 28px 0;
+}
+
+.sticker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.sticker img { width: 150px; height: 150px; }
+.sticker label { font-weight: bold; }
+
+input, select {
+  width: 90px;
+  padding: 10px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: white;
+  color: var(--texto);
+  font-size: 1rem;
+  text-align: center;
+}
+
+.selectores {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 28px 0;
+}
+
+button {
+  padding: 11px 24px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--acento);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover { background: #4848b8; }
+button:focus-visible, input:focus-visible, select:focus-visible, img:focus-visible {
+  outline: 3px solid rgba(91, 91, 214, 0.3);
+  outline-offset: 3px;
+}
+
+.resultado {
+  min-height: 24px;
+  margin: 18px 0 0;
+  color: var(--texto) !important;
+  font-weight: bold;
+}
+
+@media (max-width: 650px) {
+  .stickers { grid-template-columns: 1fr; }
+  .ejercicio { padding: 22px 16px; }
+}
